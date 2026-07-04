@@ -1,0 +1,8 @@
+node_modules/
+.dev/
+packages/*/dist/
+packages/app/dist/
+packages/app/.expo/
+packages/expo-two-way-audio/build/
+*.tsbuildinfo
+.DS_Store
